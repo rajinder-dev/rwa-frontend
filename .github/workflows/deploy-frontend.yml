@@ -23,8 +23,8 @@ jobs:
 
       - name: Build production bundle
         env:
-          REACT_APP_API_URL: ${{ secrets.API_URL }}
-          VITE_API_URL: ${{ secrets.API_URL }}
+          REACT_APP_ASSET_OWNER_Url: ${{ secrets.REACT_APP_ASSET_OWNER_Url }}
+          REACT_APP_STRIPE_PUBLISHABLE_KEY: ${{ secrets.REACT_APP_STRIPE_PUBLISHABLE_KEY }}
           CI: false
         run: npm run build
 
