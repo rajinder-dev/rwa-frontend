@@ -1,0 +1,7 @@
+{
+    "npm.enableRunFromFolder": false,
+    "files.simpleDialog.enable": false,
+    "window.closeWhenEmpty": false,
+    "terminal.integrated.hideOnLastClosed": true,
+    "explorer.autoReveal": false
+}
