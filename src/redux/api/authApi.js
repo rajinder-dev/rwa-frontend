@@ -149,6 +149,7 @@ export const authApi = createApi({
     "InvestorStakingPools",
     "InvestorStakingPositions",
     "InvestorLoans",
+    "InvestorHoldings",
     "AdminLoans",
   ],
   endpoints: (builder) => ({
@@ -225,12 +226,14 @@ export const authApi = createApi({
           params: q,
         };
       },
+      providesTags: [{ type: "InvestorHoldings", id: "LIST" }],
     }),
     getInvestorAssetById: builder.query({
       query: (assetId) => ({
         url: `/api/investor/assets/${encodeURIComponent(String(assetId ?? "").trim())}`,
         method: "GET",
       }),
+      providesTags: [{ type: "InvestorHoldings", id: "LIST" }],
     }),
     getOwnerAssetById: builder.query({
       query: (assetId) => ({
@@ -256,6 +259,7 @@ export const authApi = createApi({
         url: `/api/investor/assets/${encodeURIComponent(String(assetId ?? "").trim())}/summary`,
         method: "GET",
       }),
+      providesTags: [{ type: "InvestorHoldings", id: "LIST" }],
     }),
     getMyInvestments: builder.query({
       query: (params = {}) => ({
@@ -266,6 +270,7 @@ export const authApi = createApi({
           limit: params.limit ?? 10,
         },
       }),
+      providesTags: [{ type: "InvestorHoldings", id: "LIST" }],
     }),
     /** GET /api/admin/loans — loan applications across all investors, by tab */
     getAdminLoans: builder.query({
@@ -388,6 +393,7 @@ export const authApi = createApi({
         url: "/api/investor/dashboard",
         method: "GET",
       }),
+      providesTags: [{ type: "InvestorHoldings", id: "LIST" }],
     }),
     getInvestorPayouts: builder.query({
       query: (params = {}) => {

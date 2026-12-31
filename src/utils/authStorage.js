@@ -63,6 +63,9 @@ export function authStorageRemove(key) {
   }
 }
 
+/** Open assistant conversation and undecided approvals (see investor/assistant) */
+export const ASSISTANT_SESSION_KEY = "investorAssistantSession";
+
 /** Keys written by login / signup / wallet linking — cleared on signOut */
 const SESSION_AUTH_KEYS = [
   "token",
@@ -72,6 +75,7 @@ const SESSION_AUTH_KEYS = [
   "investor_wallet_address",
   "investor_wallet_provider",
   "userId",
+  ASSISTANT_SESSION_KEY,
 ];
 
 export function clearAuthSessionStorage() {

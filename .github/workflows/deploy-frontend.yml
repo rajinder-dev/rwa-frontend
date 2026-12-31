@@ -25,6 +25,7 @@ jobs:
         env:
           REACT_APP_ASSET_OWNER_Url: ${{ secrets.REACT_APP_ASSET_OWNER_Url }}
           REACT_APP_STRIPE_PUBLISHABLE_KEY: ${{ secrets.REACT_APP_STRIPE_PUBLISHABLE_KEY }}
+          REACT_APP_AI_API_URL: ${{ secrets.REACT_APP_AI_API_URL }}
           CI: false
         run: npm run build
 

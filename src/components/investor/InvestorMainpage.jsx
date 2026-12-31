@@ -3,6 +3,7 @@ import { Box, ThemeProvider, CssBaseline } from "@mui/material";
 import { Outlet } from "react-router-dom";
 import InvestorSidebar from "./InvestorSidebar";
 import InvestorHeader from "./InvestorHeader";
+import InvestorAssistant from "./assistant/InvestorAssistant";
 
 import {
   DRAWER_WIDTH,
@@ -69,6 +70,7 @@ export default function InvestorMainpage() {
           <Outlet />
         </Box>
       </Box>
+      <InvestorAssistant />
     </ThemeProvider>
   );
 }
